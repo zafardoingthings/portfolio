@@ -26,4 +26,3 @@ Avoid putting real OpenAI API keys in `VITE_*` variables. The current in-browser
 - `public/hero-workspace.png`: concept artwork.
 - `public/zafar-ali-resume.pdf`: resume.
 
-Visual in this file was generated with Microsoft Copilot.
